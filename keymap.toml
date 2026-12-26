@@ -1,0 +1,802 @@
+ref_width = 1536
+ref_height = 640
+
+[[keys]]
+id = 1
+label = "Esc"
+row = 0
+led = 0
+x1 = 74
+y1 = 60
+x2 = 155
+y2 = 144
+
+[[keys]]
+id = 2
+label = "F1"
+row = 0
+led = 12
+x1 = 237
+y1 = 61
+x2 = 318
+y2 = 144
+
+[[keys]]
+id = 3
+label = "F2"
+row = 0
+led = 18
+x1 = 323
+y1 = 60
+x2 = 404
+y2 = 145
+
+[[keys]]
+id = 4
+label = "F3"
+row = 0
+led = 24
+x1 = 409
+y1 = 61
+x2 = 490
+y2 = 144
+
+[[keys]]
+id = 5
+label = "F4"
+row = 0
+led = 30
+x1 = 496
+y1 = 61
+x2 = 577
+y2 = 144
+
+[[keys]]
+id = 6
+label = "F5"
+row = 0
+led = 36
+x1 = 604
+y1 = 60
+x2 = 686
+y2 = 144
+
+[[keys]]
+id = 7
+label = "F6"
+row = 0
+led = 42
+x1 = 691
+y1 = 60
+x2 = 773
+y2 = 145
+
+[[keys]]
+id = 8
+label = "F7"
+row = 0
+led = 48
+x1 = 778
+y1 = 60
+x2 = 860
+y2 = 144
+
+[[keys]]
+id = 9
+label = "F8"
+row = 0
+led = 54
+x1 = 865
+y1 = 60
+x2 = 947
+y2 = 144
+
+[[keys]]
+id = 10
+label = "F9"
+row = 0
+led = 60
+x1 = 979
+y1 = 60
+x2 = 1062
+y2 = 144
+
+[[keys]]
+id = 11
+label = "F10"
+row = 0
+led = 66
+x1 = 1066
+y1 = 60
+x2 = 1150
+y2 = 144
+
+[[keys]]
+id = 12
+label = "F11"
+row = 0
+led = 72
+x1 = 1155
+y1 = 60
+x2 = 1238
+y2 = 144
+
+[[keys]]
+id = 13
+label = "F12"
+row = 0
+led = 78
+x1 = 1243
+y1 = 60
+x2 = 1328
+y2 = 144
+
+[[keys]]
+id = 14
+label = "`"
+row = 1
+led = 1
+x1 = 74
+y1 = 173
+x2 = 153
+y2 = 254
+
+[[keys]]
+id = 15
+label = "1"
+row = 1
+led = 7
+x1 = 158
+y1 = 173
+x2 = 236
+y2 = 254
+
+[[keys]]
+id = 16
+label = "2"
+row = 1
+led = 13
+x1 = 241
+y1 = 173
+x2 = 322
+y2 = 254
+
+[[keys]]
+id = 17
+label = "3"
+row = 1
+led = 19
+x1 = 327
+y1 = 174
+x2 = 407
+y2 = 254
+
+[[keys]]
+id = 18
+label = "4"
+row = 1
+led = 25
+x1 = 412
+y1 = 174
+x2 = 492
+y2 = 254
+
+[[keys]]
+id = 19
+label = "5"
+row = 1
+led = 31
+x1 = 496
+y1 = 174
+x2 = 577
+y2 = 254
+
+[[keys]]
+id = 20
+label = "6"
+row = 1
+led = 37
+x1 = 581
+y1 = 173
+x2 = 662
+y2 = 254
+
+[[keys]]
+id = 21
+label = "7"
+row = 1
+led = 43
+x1 = 667
+y1 = 173
+x2 = 750
+y2 = 254
+
+[[keys]]
+id = 22
+label = "8"
+row = 1
+led = 49
+x1 = 755
+y1 = 174
+x2 = 837
+y2 = 254
+
+[[keys]]
+id = 23
+label = "9"
+row = 1
+led = 55
+x1 = 843
+y1 = 173
+x2 = 925
+y2 = 254
+
+[[keys]]
+id = 24
+label = "0"
+row = 1
+led = 61
+x1 = 930
+y1 = 173
+x2 = 1012
+y2 = 254
+
+[[keys]]
+id = 25
+label = "-"
+row = 1
+led = 67
+x1 = 1017
+y1 = 173
+x2 = 1099
+y2 = 254
+
+[[keys]]
+id = 26
+label = "="
+row = 1
+led = 73
+x1 = 1104
+y1 = 173
+x2 = 1187
+y2 = 254
+
+[[keys]]
+id = 27
+label = "Backspace"
+row = 1
+led = 79
+x1 = 1192
+y1 = 173
+x2 = 1367
+y2 = 254
+
+[[keys]]
+id = 28
+label = "Delete"
+row = 1
+led = 85
+x1 = 1371
+y1 = 173
+x2 = 1462
+y2 = 254
+
+[[keys]]
+id = 29
+label = "Tab"
+row = 2
+led = 2
+x1 = 74
+y1 = 258
+x2 = 196
+y2 = 338
+
+[[keys]]
+id = 30
+label = "Q"
+row = 2
+led = 8
+x1 = 201
+y1 = 258
+x2 = 281
+y2 = 338
+
+[[keys]]
+id = 31
+label = "W"
+row = 2
+led = 14
+x1 = 286
+y1 = 258
+x2 = 367
+y2 = 338
+
+[[keys]]
+id = 32
+label = "E"
+row = 2
+led = 20
+x1 = 372
+y1 = 258
+x2 = 453
+y2 = 338
+
+[[keys]]
+id = 33
+label = "R"
+row = 2
+led = 26
+x1 = 458
+y1 = 259
+x2 = 539
+y2 = 338
+
+[[keys]]
+id = 34
+label = "T"
+row = 2
+led = 32
+x1 = 544
+y1 = 258
+x2 = 624
+y2 = 338
+
+[[keys]]
+id = 35
+label = "Y"
+row = 2
+led = 38
+x1 = 629
+y1 = 258
+x2 = 710
+y2 = 338
+
+[[keys]]
+id = 36
+label = "U"
+row = 2
+led = 44
+x1 = 716
+y1 = 259
+x2 = 796
+y2 = 338
+
+[[keys]]
+id = 37
+label = "I"
+row = 2
+led = 50
+x1 = 801
+y1 = 259
+x2 = 882
+y2 = 338
+
+[[keys]]
+id = 38
+label = "O"
+row = 2
+led = 56
+x1 = 887
+y1 = 258
+x2 = 969
+y2 = 338
+
+[[keys]]
+id = 39
+label = "P"
+row = 2
+led = 62
+x1 = 974
+y1 = 258
+x2 = 1057
+y2 = 338
+
+[[keys]]
+id = 40
+label = "["
+row = 2
+led = 68
+x1 = 1062
+y1 = 258
+x2 = 1145
+y2 = 338
+
+[[keys]]
+id = 41
+label = "]"
+row = 2
+led = 74
+x1 = 1150
+y1 = 259
+x2 = 1234
+y2 = 338
+
+[[keys]]
+id = 42
+label = "\\"
+row = 2
+led = 80
+x1 = 1239
+y1 = 259
+x2 = 1367
+y2 = 338
+
+[[keys]]
+id = 43
+label = "PgUp"
+row = 2
+led = 86
+x1 = 1372
+y1 = 258
+x2 = 1462
+y2 = 338
+
+[[keys]]
+id = 44
+label = "CapsLock"
+row = 3
+led = 3
+x1 = 74
+y1 = 342
+x2 = 218
+y2 = 422
+
+[[keys]]
+id = 45
+label = "A"
+row = 3
+led = 9
+x1 = 222
+y1 = 343
+x2 = 303
+y2 = 422
+
+[[keys]]
+id = 46
+label = "S"
+row = 3
+led = 15
+x1 = 308
+y1 = 343
+x2 = 390
+y2 = 422
+
+[[keys]]
+id = 47
+label = "D"
+row = 3
+led = 21
+x1 = 395
+y1 = 343
+x2 = 476
+y2 = 422
+
+[[keys]]
+id = 48
+label = "F"
+row = 3
+led = 27
+x1 = 481
+y1 = 343
+x2 = 563
+y2 = 422
+
+[[keys]]
+id = 49
+label = "G"
+row = 3
+led = 33
+x1 = 567
+y1 = 343
+x2 = 649
+y2 = 422
+
+[[keys]]
+id = 50
+label = "H"
+row = 3
+led = 39
+x1 = 653
+y1 = 343
+x2 = 735
+y2 = 422
+
+[[keys]]
+id = 51
+label = "J"
+row = 3
+led = 45
+x1 = 740
+y1 = 343
+x2 = 821
+y2 = 422
+
+[[keys]]
+id = 52
+label = "K"
+row = 3
+led = 51
+x1 = 825
+y1 = 343
+x2 = 907
+y2 = 422
+
+[[keys]]
+id = 53
+label = "L"
+row = 3
+led = 57
+x1 = 912
+y1 = 343
+x2 = 995
+y2 = 422
+
+[[keys]]
+id = 54
+label = ";"
+row = 3
+led = 63
+x1 = 1000
+y1 = 343
+x2 = 1084
+y2 = 422
+
+[[keys]]
+id = 55
+label = "'"
+row = 3
+led = 69
+x1 = 1089
+y1 = 343
+x2 = 1174
+y2 = 422
+
+[[keys]]
+id = 56
+label = "Enter"
+row = 3
+led = 81
+x1 = 1178
+y1 = 342
+x2 = 1367
+y2 = 422
+
+[[keys]]
+id = 57
+label = "PgDn"
+row = 3
+led = 87
+x1 = 1372
+y1 = 343
+x2 = 1462
+y2 = 422
+
+[[keys]]
+id = 58
+label = "LShift"
+row = 4
+led = 4
+x1 = 74
+y1 = 426
+x2 = 262
+y2 = 503
+
+[[keys]]
+id = 59
+label = "Z"
+row = 4
+led = 10
+x1 = 267
+y1 = 426
+x2 = 347
+y2 = 503
+
+[[keys]]
+id = 60
+label = "X"
+row = 4
+led = 16
+x1 = 352
+y1 = 426
+x2 = 433
+y2 = 503
+
+[[keys]]
+id = 61
+label = "C"
+row = 4
+led = 22
+x1 = 438
+y1 = 426
+x2 = 519
+y2 = 503
+
+[[keys]]
+id = 62
+label = "V"
+row = 4
+led = 28
+x1 = 524
+y1 = 426
+x2 = 606
+y2 = 503
+
+[[keys]]
+id = 63
+label = "B"
+row = 4
+led = 34
+x1 = 611
+y1 = 426
+x2 = 693
+y2 = 503
+
+[[keys]]
+id = 64
+label = "N"
+row = 4
+led = 40
+x1 = 697
+y1 = 426
+x2 = 780
+y2 = 503
+
+[[keys]]
+id = 65
+label = "M"
+row = 4
+led = 46
+x1 = 784
+y1 = 426
+x2 = 866
+y2 = 503
+
+[[keys]]
+id = 66
+label = ","
+row = 4
+led = 52
+x1 = 871
+y1 = 426
+x2 = 954
+y2 = 503
+
+[[keys]]
+id = 67
+label = "."
+row = 4
+led = 58
+x1 = 959
+y1 = 426
+x2 = 1042
+y2 = 503
+
+[[keys]]
+id = 68
+label = "/"
+row = 4
+led = 64
+x1 = 1047
+y1 = 426
+x2 = 1131
+y2 = 503
+
+[[keys]]
+id = 69
+label = "RShift"
+row = 4
+led = 70
+x1 = 1136
+y1 = 427
+x2 = 1281
+y2 = 503
+
+[[keys]]
+id = 70
+label = "Up"
+row = 4
+led = 82
+x1 = 1285
+y1 = 427
+x2 = 1367
+y2 = 503
+
+[[keys]]
+id = 71
+label = "End"
+row = 4
+led = 88
+x1 = 1372
+y1 = 427
+x2 = 1462
+y2 = 504
+
+[[keys]]
+id = 72
+label = "LCtrl"
+row = 5
+led = 5
+x1 = 74
+y1 = 507
+x2 = 176
+y2 = 586
+
+[[keys]]
+id = 73
+label = "LWin"
+row = 5
+led = 11
+x1 = 181
+y1 = 507
+x2 = 283
+y2 = 586
+
+[[keys]]
+id = 74
+label = "LAlt"
+row = 5
+led = 17
+x1 = 288
+y1 = 508
+x2 = 387
+y2 = 586
+
+[[keys]]
+id = 75
+label = "Space"
+row = 5
+led = 35
+x1 = 391
+y1 = 507
+x2 = 932
+y2 = 586
+
+[[keys]]
+id = 76
+label = "FN"
+row = 5
+led = 53
+x1 = 937
+y1 = 508
+x2 = 1039
+y2 = 586
+
+[[keys]]
+id = 77
+label = "RCtrl"
+row = 5
+led = 59
+x1 = 1044
+y1 = 508
+x2 = 1154
+y2 = 586
+
+[[keys]]
+id = 78
+label = "Left"
+row = 5
+led = 77
+x1 = 1199
+y1 = 508
+x2 = 1281
+y2 = 586
+
+[[keys]]
+id = 79
+label = "Down"
+row = 5
+led = 83
+x1 = 1285
+y1 = 508
+x2 = 1367
+y2 = 586
+
+[[keys]]
+id = 80
+label = "Right"
+row = 5
+led = 89
+x1 = 1372
+y1 = 508
+x2 = 1462
+y2 = 586

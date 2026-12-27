@@ -2,6 +2,7 @@ id = "aula-f75"
 name = "AULA F75"
 vendor = "AULA"
 kind = "keyboard"
+default_color = "#FFFFFF"
 vendor_id = 0x258A
 product_ids = [0x010C]
 wireless_vendor_id = 0x3554
@@ -23,6 +24,7 @@ glow_map = "aula_f75_glow.png"
 [[effects]]
 id = 1
 name = "Static"
+preview = "static"
 speed = false
 colorful = true
 color = true
@@ -30,6 +32,7 @@ color = true
 [[effects]]
 id = 2
 name = "Breathing"
+preview = "breathing"
 speed = true
 colorful = true
 color = true
@@ -37,6 +40,7 @@ color = true
 [[effects]]
 id = 3
 name = "Rainbow"
+preview = "rainbow"
 speed = true
 colorful = false
 color = false
@@ -44,6 +48,7 @@ color = false
 [[effects]]
 id = 4
 name = "Row wave"
+preview = "row_wave"
 speed = true
 colorful = true
 color = true
@@ -51,6 +56,7 @@ color = true
 [[effects]]
 id = 5
 name = "Raindrops"
+preview = "raindrops"
 speed = true
 colorful = true
 color = true
@@ -58,6 +64,7 @@ color = true
 [[effects]]
 id = 6
 name = "Wheel"
+preview = "wheel"
 speed = true
 colorful = true
 color = true
@@ -65,6 +72,7 @@ color = true
 [[effects]]
 id = 7
 name = "Ripples"
+preview = "ripples"
 speed = true
 colorful = true
 color = true
@@ -72,6 +80,7 @@ color = true
 [[effects]]
 id = 8
 name = "Stars"
+preview = "stars"
 speed = true
 colorful = true
 color = true
@@ -80,6 +89,7 @@ color = true
 [[effects]]
 id = 10
 name = "Snake"
+preview = "snake"
 speed = true
 colorful = true
 color = true
@@ -87,6 +97,7 @@ color = true
 [[effects]]
 id = 11
 name = "Stream"
+preview = "stream"
 speed = true
 colorful = true
 color = true
@@ -94,6 +105,7 @@ color = true
 [[effects]]
 id = 12
 name = "Reaction"
+preview = "reaction"
 speed = true
 colorful = true
 color = true
@@ -101,6 +113,7 @@ color = true
 [[effects]]
 id = 13
 name = "Pulse"
+preview = "pulse"
 speed = true
 colorful = true
 color = true
@@ -110,6 +123,7 @@ color = true
 [[effects]]
 id = 16
 name = "Waterfall"
+preview = "waterfall"
 speed = true
 colorful = false
 color = false
@@ -117,6 +131,7 @@ color = false
 [[effects]]
 id = 17
 name = "Blossoming"
+preview = "blossoming"
 speed = true
 colorful = false
 color = false
@@ -125,6 +140,7 @@ color = false
 [[effects]]
 id = 21
 name = "Custom"
+preview = "custom"
 speed = false
 colorful = false
 color = false
@@ -132,63 +148,64 @@ color = false
 [[effects]]
 id = 0
 name = "Off"
+preview = "off"
 speed = false
 colorful = false
 color = false
 
-# Горячие клавиши и способы подключения (из комплектной памятки AULA F75)
+# Keyboard shortcuts and connection modes (AULA F75 manual)
 [[shortcuts]]
 keys = "Fn + ↑"
-action = "Яркость подсветки +"
+action = "Brightness +"
 
 [[shortcuts]]
 keys = "Fn + ↓"
-action = "Яркость подсветки −"
+action = "Brightness −"
 
 [[shortcuts]]
 keys = "Fn + ←"
-action = "Скорость эффекта −"
+action = "Effect speed −"
 
 [[shortcuts]]
 keys = "Fn + →"
-action = "Скорость эффекта +"
+action = "Effect speed +"
 
 [[shortcuts]]
 keys = "Fn + Tab"
-action = "Переключить цвет подсветки"
+action = "Cycle backlight color"
 
 [[shortcuts]]
 keys = "Fn + \\"
-action = "Переключить режим подсветки"
+action = "Cycle backlight mode"
 
 [[shortcuts]]
 keys = "Fn + LShift"
-action = "Подсветка индикатора зарядки"
+action = "Toggle battery indicator"
 
 [[shortcuts]]
 keys = "Fn + Q"
-action = "Режим Android"
+action = "Android mode"
 
 [[shortcuts]]
 keys = "Fn + W"
-action = "Режим Windows"
+action = "Windows mode"
 
 [[shortcuts]]
 keys = "Fn + E"
-action = "Режим macOS"
+action = "macOS mode"
 
 [[shortcuts]]
-keys = "Fn + Esc (3с)"
-action = "Сброс (BT-пары сохраняются)"
+keys = "Fn + Esc (3s)"
+action = "Reset (keeps BT pairs)"
 
 [[guide]]
 title = "2.4 GHz"
-text = "Переключи тумблер в [2.4G], достань USB-ресивер из слота в левом верхнем углу клавиатуры и подключи к ПК."
+text = "Flip the switch to [2.4G], pull the USB receiver from the top-left slot, and plug it into your PC."
 
 [[guide]]
 title = "Bluetooth"
-text = "Переключи в [BT], зажми Fn + 1 (или 2 / 3) на 3 сек до быстрого мигания синего диода. Подключись к AULA-F75 3.0 или AULA-F75 5.0."
+text = "Flip the switch to [BT], hold Fn + 1 (or 2 / 3) for 3 sec until the blue LED blinks fast. Pair with AULA-F75 3.0 or AULA-F75 5.0."
 
 [[guide]]
-title = "USB (провод)"
-text = "Переключи тумблер в проводной режим и подключи кабель Type-C к клавиатуре и ПК."
+title = "USB (wired)"
+text = "Flip the switch to wired mode and connect the Type-C cable to the keyboard and your PC."
